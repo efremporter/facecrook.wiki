@@ -1,4 +1,4 @@
-MVP List
+# MVP List
 ***
 FaceCrook, a Facebook clone, is a social media application that allows users to publicly share photos that can be liked. These photos can be liked and viewed by other users, who can also leave comments on them.
 

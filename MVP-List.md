@@ -7,10 +7,10 @@ FaceCrook, a Facebook clone, is a social media application that allows users to 
 > * Users can use a demo login to try the site
 > * Users can't use certain features without logging in (creating posts & likes)
 
-### 2. Hosting on Heroku (01/25/2022, 1 day)
+### 2. Hosting on Heroku (01/25/2022, 0.5 days)
 > * Deploy website to Heroku
 
-### 3. Profiles (01/26/2022, 2 days)
+### 3. Profiles (01/25/2022, 2.5 days)
 > * Users can visit their own profile
 > * Users can change information on their profile
 > * Users can view the profiles of other users

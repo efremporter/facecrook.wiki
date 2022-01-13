@@ -7,5 +7,5 @@ FaceCrook Live
 * [MVP list](https://github.com/efremporter/facecrook/wiki/Backend-Routes)
 * [Schema]()
 * [Sample State]()
-* [Frontend routes and components]()
+* [Frontend routes and components](https://github.com/efremporter/facecrook/wiki/Frontend-Routes)
 * [Backend routes](https://github.com/efremporter/facecrook/wiki/Backend-Routes)

@@ -10,7 +10,7 @@
 | `session_token`   | string    | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
-> * index on `email, unique: true`
+* index on `email, unique: true`
 > * index on `name`
 > * index on `session_token, unique: true`
 `has_many posts`

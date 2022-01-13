@@ -11,6 +11,19 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 * index on `email, unique: true`
-> * index on `name`
-> * index on `session_token, unique: true`
+* index on `name`
+* index on `session_token, unique: true`
 `has_many posts`
+
+### `posts`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, primary key          |
+| `author_id` | integer   | not null, indexed, foreign key |
+| `body`      | string    | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+* index on `author_id, unique: true`
+* `has_many likes`
+* `has_many comments`
+* `belongs_to author`

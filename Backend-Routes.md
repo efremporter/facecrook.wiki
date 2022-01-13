@@ -3,3 +3,25 @@
 ## HTML
 
 ## API Endpoints
+
+`users`
+> * `GET /api/users` - returns all users for the User Search feature 
+> * `POST /api/users` - creates a new user (sign up)
+
+`session`
+> * `POST /api/session` create a new session (log in)
+> *  `DELETE /api/session` destroy a session (log out)
+
+`posts`
+> * `GET /api/posts/:id` - return a post
+> * `POST /api/posts` - create a post
+> * `DELETE /api/post/:id` - delete a post
+> * `PATCH /api/post/:id` - edit a post
+
+`likes`
+> * `POST /api/likes` - like a post
+> * `DELETE /api/likes/:id` unlike a post
+
+`comments`
+> * `POST /api/comments` - create a comment
+> * `DELETE /api/comments/:id` - delete a comment

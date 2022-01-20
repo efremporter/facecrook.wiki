@@ -1,4 +1,4 @@
-Welcome to the facecrook wiki!
+Welcome to the FaceCrook wiki!
 
 # FaceCrook Design Documents
 

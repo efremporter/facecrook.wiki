@@ -23,7 +23,7 @@
     posts: {
       1: {
         id: 1,
-        body: "Great website! Come work for me...",
+        body: "Great website! Come work for me!",
         authorId: 23,
       },
       2: {

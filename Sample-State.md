@@ -5,10 +5,8 @@
   entities: {
     users: {
       1: {
-        id: 1
+        id: 1,
         name: "Efrem Porter"
-        age: 22
-
       }
     }
     posts: {

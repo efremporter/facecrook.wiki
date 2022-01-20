@@ -5,7 +5,7 @@
 * `/login`
   * `SessionForm`
 * `/signup`
-  * 'SessionForm`
+  * `SessionForm`
 * `/feed`
   * `PostIndex`
     * `PostIndexItem`

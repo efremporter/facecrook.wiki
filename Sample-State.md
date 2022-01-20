@@ -8,12 +8,12 @@
         id: 1,
         email: "efrem@Please_Hire_Me.com",
         name: "Efrem Porter"
-      }
+      },
       12: {
         id: 12,
         email: "isaiah@tde.com",
         name: "Isaiah Rashad"
-      }
+      },
       23: {
         id: 23,
         email: "elon@tesla.com",

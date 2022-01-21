@@ -7,6 +7,7 @@
 ### `users`
 * `GET /api/users` - returns all users for the User Search feature 
 * `POST /api/users` - creates a new user (sign up)
+* `DELETE /api/users/:user_id` - deletes the current user
 
 ### `session`
 * `POST /api/session` create a new session (log in)

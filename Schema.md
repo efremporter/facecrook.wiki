@@ -33,7 +33,7 @@
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `user_id`  | integer   | not null, indexed, foreign key |
+| `user_id`    | integer   | not null, indexed, foreign key |
 | `post_id`    | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
@@ -47,7 +47,7 @@
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `body`       | string    | not null
+| `body`       | string    | not null                       |
 | `user_id`    | integer   | not null, indexed, foreign key |
 | `post_id`    | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
@@ -58,3 +58,12 @@
 * `belongs_to post`
 * `belongs_to user`
 
+### `friends`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `user_id`    | integer   | not null, foreign key          |
+| `friend_id`  | integer   | not null, foreign key          |
+| `status`     | boolean   | not null                       |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |

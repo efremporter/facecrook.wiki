@@ -69,4 +69,4 @@
 | `updated_at` | datetime  | not null                       |
 * `user_id` references `users`
 * `friend_id` references `users`
-* belongs_to user`
+* `belongs_to user`

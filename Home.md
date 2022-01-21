@@ -2,7 +2,7 @@ Welcome to the FaceCrook wiki!
 
 # FaceCrook Design Documents
 
-[FaceCrook Live]
+[FaceCrook Live]()
 
 * [MVP list](https://github.com/efremporter/facecrook/wiki/MVP-List)
 * [Schema](https://github.com/efremporter/facecrook/wiki/Schema)

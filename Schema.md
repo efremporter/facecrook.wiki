@@ -57,3 +57,4 @@
 * index on `[:user_id, :post_id], unique: true`
 * `belongs_to post`
 * `belongs_to user`
+

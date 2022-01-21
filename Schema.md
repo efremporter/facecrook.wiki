@@ -67,3 +67,6 @@
 | `status`     | boolean   | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
+* `user_id` references `users`
+* `friend_id` references `users`
+* belongs_to user`

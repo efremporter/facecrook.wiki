@@ -37,6 +37,13 @@
         authorId: 1,
       }
     },
+    friends: {
+      1: {
+        id: 1,
+        userId: 23,
+        friendId: 12
+      }
+    },
     likes: {
       1: {
         id: 1, 

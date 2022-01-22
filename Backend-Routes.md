@@ -27,4 +27,5 @@
 
 ### `comments`
 * `POST /api/comments` - create a comment
+* `PATCH /api/comments/:id` - edit a comment
 * `DELETE /api/comments/:id` - delete a comment

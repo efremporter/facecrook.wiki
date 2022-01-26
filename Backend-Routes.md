@@ -6,6 +6,7 @@
 ## API Endpoints
 
 ### `users`
+* `GET /api/users/:user_id/posts` - returns all posts from a user
 * `GET /api/users` - returns all users for the User Search feature
 * `SHOW /api/users/:user_id` - displays a user's profile
 * `POST /api/users` - creates a new user (sign up)

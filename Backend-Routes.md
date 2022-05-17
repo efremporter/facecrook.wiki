@@ -13,8 +13,8 @@
 * `DELETE /api/users/:user_id` - deletes the current user
 
 ### `session`
-* `POST /api/session` create a new session (log in)
-*  `DELETE /api/session` destroy a session (log out)
+* `POST /api/session` - create a new session (log in)
+*  `DELETE /api/session` - destroy a session (log out)
 
 ### `posts`
 * `GET /api/posts/:id` - return a post
